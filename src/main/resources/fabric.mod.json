@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "crystaloptimizer",
+  "version": "${version}",
+  "name": "Crystal Optimizer",
+  "description": "Client-side crystal prediction: removes an end crystal locally the moment you hit it, so you can place the next one without waiting for the server.",
+  "authors": [
+    "YOUR_NAME"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "mixins": [
+    "crystaloptimizer.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.8",
+    "java": ">=21"
+  },
+  "contact": {
+    "homepage": "https://github.com/YOUR_NAME/crystal-optimizer",
+    "sources": "https://github.com/YOUR_NAME/crystal-optimizer",
+    "issues": "https://github.com/YOUR_NAME/crystal-optimizer/issues"
+  }
+}
